@@ -10,10 +10,9 @@ import java.util.Optional;
 
 public class MySQLArticleRepositoryAdapter implements ArticleRepositoryPort {
 
-    // Apunta a la base de datos local que creamos en tu MySQL
     private final String url = "jdbc:mysql://localhost:3306/inventario_mercancia";
     private final String user = "root";
-    private final String password = "@Camjad0618";
+    private final String password = "";
 
     private Connection getConnection() throws SQLException {
         return DriverManager.getConnection(url, user, password);
